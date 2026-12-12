@@ -8,7 +8,7 @@ Agorist ┃ FOSS enthusiast ┃ Co-founder: [**XMR.RU**](https://xmr.ru/)
 Hash: SHA512
 
 * Keyoxide: https://keyoxide.org/D87F715705F24AEFBA40301B6D8D5CB39ADC3EA7
-* SimpleX: https://smp1.simplexonflux.com/a#U3mQad-A_zBxwjNvGpEVIyxI04sGlI3WTvvaasnsp9Y
+* SimpleX: https://smp18.simplex.im/a#kMIaffl83jS7C8k-oDTV6NBJa2SuCht1pF1ob6AgmZ8
 * Telegram: https://t.me/thefuzzstone  (Telegram ID: 253373664)
 * X: https://x.com/thefuzzstone
 * Nostr: npub1testfxupzps79vj8nc3qwhtrvrj9cgygfuztsh387szqhx3hee0s345l24
@@ -19,22 +19,21 @@ Hash: SHA512
 * Bits.Media: https://forum.bits.media/index.php?/profile/27101-thefuzzstone/
 * Bitcointalk: https://bitcointalk.org/index.php?action=profile;u=679341  [abandoned since 2020]
 
-
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEERDx3gnlqI2Zj2EzGL72d6KiMLLMFAmiH7rMACgkQL72d6KiM
-LLONKA/9GgixJDLCjgDA0ERB7sBCJUKSVxtY9b5RgMWqGkWYI/2eo0N1fyVb64XP
-9Wc/m+gN9dF41JZLrMGgBYyiFbHuPyRQB6ode8GsfXwSuXZccKqq/LcAMgODGe7s
-6MokhYaiB5QhWfkwWUjmBcOJtKlM72rWfOjEeV0QGQVcugemKbC31c5i7oeWCCE6
-kbeU4mUufS0XzM1sZcYXl3xYPfEiwYPKxOZFQsDHLqRDOJpTcgdcr3RPZKaYDyR3
-++DBPOus65dJ8ZQj9xUfsYSvuipQmjj3HoSwoRUYCIpyru0np2SvpsIvrfI9zvnH
-NOOy7tI70O77L3WnhWcc096BhA9JQHPnPA878/Ux+bnmfs+wka8oGvxPdk60THPH
-zVEyYBqwZsnb6ujHHuIz5IFCJLoXSV69OX0unDK0GD/P1SqzfXDEGKI/piphTPuy
-GmW1cyB3yULC3vbKbO3zVff8YO9PAqwbJg0EO0xvO9d29UAC1ADNkc0DoCbhg6ZS
-0U7DPJqwwMIsPWSnruw9naDj7ETHeR0c9tnoCFCMyV5a0HS1fsKvs8DvbYnCntEQ
-rnnj9OorwT32jwxpLga59qOATbitOetpUujw3AtuDljuiHY3TjO70aSddkOKxlg7
-7UMixK1QEJOBkTGEwcJQXlGIN7LMoBa6Z70TyHewboqA2hlX1ww=
-=THC0
+iQIzBAEBCgAdFiEERDx3gnlqI2Zj2EzGL72d6KiMLLMFAmsdiGUACgkQL72d6KiM
+LLMj6Q/9EzAM0yHkIfeHxuHHobfL83bRWmKohXQmirgVokW99v3ijzxj7qTSyOns
+iwBfLSbqYnG8tCKTjhzOTLMTYRy4AcitFgkhglZbra/5nc6Mw228RFr4gyNtqbBY
+ahulBz0JkcXle+Oq4ynvz0DN9iM/7Si64BOQEGM2oPGt6juM2IN1w58cjh3Cu1/b
+BuFR7D/D1GU4mzTPGM8ATjabg0szD7HYYiC68rF2arChkhpxIgdm5TaKyl9SQOv3
+uiG6phlsYDqjKc2sYDs/IlFu0uf5VG9wKMqFSidxzuLKVqUES1zDuf3tQgmNWGRZ
+0MSacAdECIcYeteoiP0C/20DFcdgNP6b51++vtCcE8b0xwZn56ir4ciL2eOctI0N
+LpQbGH6vNBs/x+4XU7cRRskCQpVPEahguqa86iP0Uotwxz7pBiYCaEHsJ2TLz4pO
+60rk2yPmT13u+n8+r6ktNzAGxRyc3ZyIhf1PlafgDIHaTCbNciP07WZ5GckRXTho
+TadR3foX0wzCDyv1h6D++P3LJrVpXgYSdHUNxUAdEkL0GeyTJUa6lGSaPGX3SUOI
+XcFZ3WoYdRe78HZYae6cHhUHDDOloVb4srU4Oqm07Ri0Pju3oSO876PVzz0GfnOW
+4kI1FdkQtaIuaSi5WK3MCiLOw+IFQ0bSQJ8ZgZhoHO4aXep9L3I=
+=so8e
 -----END PGP SIGNATURE-----
 ```
 ---
